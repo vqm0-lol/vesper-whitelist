@@ -1,0 +1,3 @@
+# vqm0.lol whitelist (hashed entries; no plaintext machine identifiers)
+# entry = sha256("vqm0-whitelist-v1\n" + hwid + "|" + os_token)
+52e7abd75613e2d98ddcd04d88edc69c771ff00c0f0835fbb73e05e42f596abc
